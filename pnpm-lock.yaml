@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       pixi.js:
-        specifier: 8.23.0
-        version: 8.23.0
+        specifier: 8.24.0
+        version: 8.24.0
     devDependencies:
       '@changesets/cli':
         specifier: 3.2.0
@@ -178,7 +178,7 @@ importers:
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0))
       '@pixi/devtools':
         specifier: 2.0.1
-        version: 2.0.1(pixi.js@8.23.0)
+        version: 2.0.1(pixi.js@8.24.0)
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -1743,8 +1743,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==, tarball: https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz}
     engines: {node: '>=12'}
 
-  pixi.js@8.23.0:
-    resolution: {integrity: sha512-RkWSwo+mAR0d7MKnJ20IjKkWGPdFh1C0adBRYYLa+SGdxTfbrr6RnQyZZRwjBaG/bDAIQqgBcTBbiNsN6iKFVQ==, tarball: https://registry.npmjs.org/pixi.js/-/pixi.js-8.23.0.tgz}
+  pixi.js@8.24.0:
+    resolution: {integrity: sha512-7RiwAqZAtePa9t52rQkeP/thD6uvfo+mN3/ysJAdTvfYmYhB9Oe7DtDrQ0CZrM03j4dVUC5UbI2VBtGFY1potw==, tarball: https://registry.npmjs.org/pixi.js/-/pixi.js-8.24.0.tgz}
 
   playwright-core@1.66.1:
     resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==, tarball: https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz}
@@ -2521,9 +2521,9 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.25.0':
     optional: true
 
-  '@pixi/devtools@2.0.1(pixi.js@8.23.0)':
+  '@pixi/devtools@2.0.1(pixi.js@8.24.0)':
     dependencies:
-      pixi.js: 8.23.0
+      pixi.js: 8.24.0
 
   '@pkgr/core@0.3.6': {}
 
@@ -3571,7 +3571,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pixi.js@8.23.0:
+  pixi.js@8.24.0:
     dependencies:
       '@types/earcut': 3.0.0
       '@webgpu/types': 0.1.74
